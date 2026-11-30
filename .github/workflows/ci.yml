@@ -297,7 +297,7 @@ jobs:
       # (default true) turns the check red on an issues verdict. Not a required
       # check yet (see the design doc). A whole-repo scan is a different command
       # (`command: ''`), not a gate flag — see the design doc's baseline appendix.
-      - uses: fallow-rs/fallow@2d55db7a9f0e3501c8be43f64400c47be365e668 # v3.44.0
+      - uses: fallow-rs/fallow@965f068ca91c11d6ab2a631101bcd3709569c422 # v3.46.0
         if: github.event_name != 'merge_group'
         with:
           command: audit
